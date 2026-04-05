@@ -29,7 +29,11 @@ function create({ writer } = {}) {
       details: ctx.details ?? null,
     };
 
-    log(entry);
+    try {
+      log(entry);
+    } catch (writerErr) {
+      console.error('[audit] writer failed:', writerErr);
+    }
   };
 }
 

@@ -11,7 +11,8 @@
  * @param {{ coordinator: object }} deps
  * @returns {(ctx: object) => void}
  */
-function create({ coordinator } = {}) {
+function create({ coordinator: _coordinator } = {}) {
+  // _coordinator: reserved for future coordinator integration, unused by design
   return function rbacGateHandler(ctx) {
     const permissions = ctx._manifest?.permissions;
     if (!permissions) return; // no permissions declared — allow

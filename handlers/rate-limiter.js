@@ -28,6 +28,7 @@ function create({ windowMs = 60_000, maxRequests = 100 } = {}) {
   if (cleanup.unref) cleanup.unref();
 
   return function rateLimiterHandler(ctx) {
+    // Falls back to 'unknown' — all requests without an IP share one counter
     const ip = ctx.options?.ip ?? 'unknown';
     const now = Date.now();
 

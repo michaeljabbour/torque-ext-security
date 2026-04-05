@@ -12,7 +12,7 @@
     "handlers/"
   ],
   "scripts": {
-    "test": "node --experimental-vm-modules node_modules/.bin/jest --experimental-vm-modules 2>/dev/null || node --test test/security.test.js"
+    "test": "node --test test/security.test.js"
   },
   "peerDependencies": {
     "@torquedev/core": ">=0.1.0"
