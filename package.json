@@ -1,0 +1,28 @@
+{
+  "name": "@torquedev/ext-security",
+  "version": "0.1.0",
+  "description": "Security hardening extension for Torque — RBAC gates, rate limiting, CSRF enforcement, and audit logging",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "handlers/"
+  ],
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/.bin/jest --experimental-vm-modules 2>/dev/null || node --test test/security.test.js"
+  },
+  "peerDependencies": {
+    "@torquedev/core": ">=0.1.0"
+  },
+  "peerDependenciesMeta": {
+    "@torquedev/core": {
+      "optional": true
+    }
+  },
+  "devDependencies": {},
+  "keywords": ["torque", "security", "rbac", "rate-limiting", "csrf", "audit"],
+  "license": "MIT"
+}
